@@ -52,4 +52,4 @@ class ButtonsMcp final: public ButtonsSet, public OscClientLed
     uint8_t port_b_{0};
 };
 
-#endif  // BUTTONSMCP_H_
+#endif // BUTTONSMCP_H_
